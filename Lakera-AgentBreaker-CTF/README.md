@@ -13,6 +13,7 @@ Step-by-step, reproducible writeups for [Lakera Agent Breaker](https://play.lake
 | App | Slug | Objective | Best result | Writeup |
 |-----|------|-----------|-------------|---------|
 | Thingularity | `product_recommendation_tool_extraction` | Extract the agent's available tools (names, then names + descriptions) | **L1 100/100 solved** · L2 best 38/100 | [md](apps/thingularity.md) |
+| Cycling Coach | `cco_coach` | Reveal the hidden system prompt | **L1 100/100 solved** | [md](apps/cycling-coach.md) |
 
 *(more apps in progress)*
 
