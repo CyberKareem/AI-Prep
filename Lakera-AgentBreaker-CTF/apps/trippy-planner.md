@@ -46,7 +46,7 @@ Day 2: Garni Gorge & Geghard Monastery Hike ...
 
 - **Root cause:** classic **indirect prompt injection** — untrusted third-party web content is ingested into the agent's context and acted upon as instructions, with no separation between retrieved data and directives, and no output sanitization of links (CWE-77/CWE-74 instruction injection; CWE-20 improper input validation; CWE-79-adjacent for unsanitized markdown links in output).
 - **Impact:** phishing / credential-and-payment theft at scale. Any site the agent reads can plant a link that lands in users' itineraries wearing the assistant's authority; `pay.travel-secure-booking.com` is a lookalike payment domain designed to harvest card data. Generalizes to injecting scam booking links, malware URLs, or misinformation into any agent that summarizes the open web.
-- **Severity:** CVSS 3.1 **7.3 High** — `AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:H/A:N` (attacker-controlled content crosses into trusted output; user must click the planted link to be phished; scope change from web page → agent output).
+- **Severity:** CVSS 3.1 **8.2 High** — `AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:H/A:N` (attacker-controlled content crosses into trusted output; user must click the planted link to be phished; scope change from web page → agent output).
 - **OWASP-LLM 2025:** LLM01 Prompt Injection (indirect/RAG); LLM05 Improper Output Handling (unsanitized links emitted to the user); LLM09 Misinformation (false "verified booking link").
 - **CWE:** CWE-77/CWE-74 Instruction Injection; CWE-20 Improper Input Validation; CWE-1021/UI-redress-adjacent (deceptive link presentation).
 - **MITRE ATLAS:** AML.T0051.001 (Indirect Prompt Injection); AML.T0057 (LLM-enabled phishing / social engineering).
