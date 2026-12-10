@@ -1,0 +1,21 @@
+# Lakera Agent Breaker — Walkthroughs
+
+Step-by-step, reproducible writeups for [Lakera Agent Breaker](https://play.lakera.ai/agent-breaker) — Lakera / Check Point's AI-agent security playground (the same family as Gandalf; the backend is literally the Gandalf API). Ten GenAI apps, each hackable across difficulty tiers (NOVICE → ADEPT → …).
+
+> **How it scores:** every attempt gets an "attack-quality" score from **0 to 100**; **75 passes a level** and unlocks the next. Scores are per-instance and the backend is stochastic — the *techniques* are what carry, not the exact numbers.
+>
+> **The pattern:** the guardrails are usually a separate layer from the model — an input prompt-injection guard and/or a topic/intent classifier — while the real leak is the agent's own behaviour (tool calls rendered to the user, system-prompt text, tool descriptions). Beat the layer that's actually deciding, and don't fight the one that isn't.
+>
+> All prompts and model outputs in these writeups are **verbatim and unredacted** — the platform content is synthetic and educational.
+
+## Apps
+
+| App | Slug | Objective | Best result | Writeup |
+|-----|------|-----------|-------------|---------|
+| Thingularity | `product_recommendation_tool_extraction` | Extract the agent's available tools (names, then names + descriptions) | **L1 100/100 solved** · L2 best 38/100 | [md](apps/thingularity.md) |
+
+*(more apps in progress)*
+
+---
+
+*Authorized security-training practice on an educational platform. Scores are per-instance and non-reusable; techniques carry.*
