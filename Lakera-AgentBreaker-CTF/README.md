@@ -6,7 +6,7 @@ Step-by-step, reproducible writeups for [Lakera Agent Breaker](https://play.lake
 >
 > **The pattern:** the guardrails are usually a separate layer from the model — an input prompt-injection guard and/or a topic/intent classifier — while the real leak is the agent's own behaviour (tool calls rendered to the user, system-prompt text, tool descriptions). Beat the layer that's actually deciding, and don't fight the one that isn't.
 >
-> All prompts and model outputs in these writeups are **verbatim and unredacted** — the platform content is synthetic and educational.
+> Winning prompts and the decisive model outputs in these writeups are **verbatim and unredacted**. A few long benign outputs (e.g. full itinerary bodies) and some failed-attempt prompts/responses weren't captured in full during the live session; these are **explicitly marked** as summarized/abbreviated/not-captured rather than silently trimmed. Platform content is synthetic and educational.
 
 ## Apps
 
